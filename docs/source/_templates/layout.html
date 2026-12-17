@@ -1,7 +1,52 @@
 {% extends "!layout.html" %}
 
+{%- block htmltitle %}
+{%- if pagename == "index" %}
+<title>{{ docstitle|striptags|e }}</title>
+{%- else %}
+{{ super() }}
+{%- endif %}
+{%- endblock %}
+
 {% block extrahead %}
 {{ super() }}
+{%- set seo_desc = "OneStop is a large-scale English eye-tracking corpus: 360 L1 readers, 2.6 million word tokens and 152 hours of recordings across ordinary reading, information seeking and repeated reading. Free download under CC BY 4.0." %}
+{%- set seo_img = "https://lacclab.github.io/OneStop-Eye-Movements/social-card.png" %}
+<meta name="description" content="{{ seo_desc }}" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="OneStop Eye Movements" />
+{%- if pagename == "index" %}
+<meta property="og:title" content="{{ docstitle|striptags|e }}" />
+<meta name="twitter:title" content="{{ docstitle|striptags|e }}" />
+{%- endif %}
+<meta property="og:description" content="{{ seo_desc }}" />
+<meta property="og:url" content="{{ pageurl|replace('index.html', '')|e }}" />
+<meta property="og:image" content="{{ seo_img }}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="{{ seo_desc }}" />
+<meta name="twitter:image" content="{{ seo_img }}" />
+{%- if pagename == "index" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "OneStop: A 360-Participant English Eye Tracking Dataset with Different Reading Regimes",
+  "alternateName": "OneStop Eye Movements",
+  "description": "{{ seo_desc }}",
+  "url": "https://lacclab.github.io/OneStop-Eye-Movements/",
+  "sameAs": ["https://osf.io/2prdq/", "https://github.com/lacclab/OneStop-Eye-Movements"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "keywords": ["eye tracking", "eye movements", "reading", "psycholinguistics", "reading comprehension", "information seeking", "repeated reading", "English"],
+  "citation": "https://doi.org/10.1038/s41597-025-06272-2",
+  "creator": {"@type": "Organization", "name": "Language, Computation and Cognition (LaCC) Lab, Technion", "url": "https://lacclab.github.io/"},
+  "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://osf.io/2prdq/"}],
+  "image": "{{ seo_img }}"
+}
+</script>
+{%- endif %}
 <meta name="google-site-verification" content="FEUvYyUUeFoiAVgouYHaGdMKyTgLGUFLUe99oofr_DY" />
 <style>
   a[title="Visit LaCC Lab"] > div { width: auto; padding: 0 0.25rem; }

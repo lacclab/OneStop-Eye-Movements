@@ -212,8 +212,8 @@ doi={10.1038/s41597-025-06272-2},
 
 Text Simplification and Text Readability
 
-* [Eye Tracking Based Cognitive Evaluation of Automatic Readability Assessment Measures (arXiv 2025)](https://arxiv.org/pdf/2502.11150)
-* [The Effect of Text Simplification on Reading Fluency and Reading Comprehension in L1 English Speakers (CogSci 2025)](https://osf.io/preprints/psyarxiv/dhk8c_v1?view_only=)
+* [Eye Tracking Based Cognitive Evaluation of Automatic Readability Assessment Methods (Computational Linguistics 2026)](https://doi.org/10.1162/COLI.a.649) · [project page](https://lacclab.github.io/Readability-Evaluation-Using-Reading-Ease-Landing/)
+* [The Effect of Text Simplification on Reading Fluency and Reading Comprehension in L1 English Speakers (CogSci 2025)](https://escholarship.org/uc/item/3tb1553f) · [project page](https://lacclab.github.io/Text-Simplification-Effects-Landing/)
 
 Reading Comprehension
 
@@ -223,17 +223,25 @@ Reading Comprehension
 Information Seeking
 
 * [Eye Movements in Information-Seeking Reading (CogSci 2023)](https://escholarship.org/content/qt6019k40d/qt6019k40d.pdf)
-* [Decoding Reading Goals from Eye Movements (ACL 2025)](https://arxiv.org/pdf/2410.20779)
-* [Decoding Open-Ended Information Seeking Goals from Eye Movements in Reading (arXiv 2025)](https://arxiv.org/pdf/2505.02872)
+* [Decoding Reading Goals from Eye Movements (ACL 2025)](https://aclanthology.org/2025.acl-long.280/) · [project page](https://lacclab.github.io/Decoding-Reading-Goals-from-Eye-Movements-Landing/)
+* [Decoding Open-Ended Information Seeking Goals from Eye Movements in Reading (ICLR 2026)](https://openreview.net/forum?id=fHr1uqkdsb) · [project page](https://lacclab.github.io/Open-Ended-Goal-Decoding-Landing/)
 
 Repeated Reading
 
 * [Déjà Vu? Decoding Repeated Reading from Eye Movements (ACL 2025)](https://arxiv.org/pdf/2502.11061)
 * [Déjà Vu: Eye Movements in Repeated Reading (CogSci 2024)](https://escholarship.org/content/qt5fd0z5qs/qt5fd0z5qs.pdf)
 
+Language Proficiency
+
+* [Language Proficiency Assessment from Eye Movements in Naturalistic Passage Reading (EMNLP 2026)](https://aclanthology.org/2026.emnlp-main.2127/) · [project page](https://lacclab.github.io/Proficiency-Assessment-from-Eye-Movements-Landing/)
+
+Benchmarks
+
+* [EyeBench: Predictive Modeling from Eye Movements in Reading (NeurIPS 2025)](https://eyebench.github.io/)
+
 Human-LLM Alignment and Memorization
 
-* [The Effect of Surprisal on Reading Times in Information Seeking and Repeated Reading (CoNLL 2024)](https://aclanthology.org/2024.conll-1.17.pdf)
+* [The Effect of Surprisal on Reading Times in Information Seeking and Repeated Reading (CoNLL 2024)](https://aclanthology.org/2024.conll-1.17/) · [project page](https://lacclab.github.io/Surprisal-Reading-Regimes-Landing/)
 
 ## License
 
