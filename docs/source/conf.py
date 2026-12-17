@@ -19,6 +19,7 @@ release = "1.0"
 # ones.
 extensions = [
     "myst_parser",
+    "sphinx_sitemap",
 ]
 
 # Add any paths that contain templates here, relative to this directory.
@@ -101,3 +102,11 @@ myst_enable_extensions = [
 ]
 
 # Change static paths to be relative to source directory
+
+# -- SEO ---------------------------------------------------------------------
+# Short title so search results are not cut off, plus a canonical base URL
+# (used for <link rel="canonical"> and the sitemap).
+html_title = "OneStop: 360-Participant English Eye-Tracking Dataset"
+html_baseurl = "https://lacclab.github.io/OneStop-Eye-Movements/"
+sitemap_url_scheme = "{link}"
+sitemap_excludes = ["search.html", "genindex.html"]
